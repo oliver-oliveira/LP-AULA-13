@@ -1,0 +1,23 @@
+#include <stdio.h>
+
+void comissao(float *preco1, float *preco2) {
+    *preco1 = *preco1 * 1.10;
+    *preco2 = *preco2 * 1.10;
+}
+
+int main() {
+    float preco1, preco2;
+
+    printf("Digite o primeiro preco: ");
+    scanf("%f", &preco1);
+
+    printf("Digite o segundo preco: ");
+    scanf("%f", &preco2);
+
+    comissao(&preco1, &preco2);
+
+    printf("\nPrecos com aumento de 10%%:\n");
+    printf("Preco 1: R$ %.2f\n", preco1);
+    printf("Preco 2: R$ %.2f\n", preco2);
+    return 0;
+}
